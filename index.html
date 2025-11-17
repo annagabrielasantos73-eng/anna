@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Açaí Delícia 🍷</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="header">
+    <h1>Açaí Delícia💜</h1>
+    <img src="tacaispng.png">
+
+    <nav>
+        <a href="#cardapio">Cardápio</a>
+        <a href="checkout.html">Carrinho</a>
+    </nav>
+</header>
+
+<section class="banner">
+    <h2>O Melhor Açaí da Cidade</h2>
+    <p>Monte seu açaí do jeitinho que você gosta!</p>
+    <a href="#cardapio" class="btn">Ver Cardápio</a>
+</section>
+
+<section id="cardapio" class="cardapio-section">
+    <h2>Cardápio</h2>
+    <div class="produtos">
+
+        <div class="item">
+            <img src="300ml.jpg">
+            <h3>Açaí 300ml</h3>
+            <p>R$ 12,00</p>
+            <button onclick="addToCart('Açaí 300ml', 12)">Adicionar</button>
+        </div>
+
+        <div class="item">
+            <img src="01-8.png">
+            <h3>Açaí 500ml</h3>
+            <p>R$ 18,00</p>
+            <button onclick="addToCart('Açaí 500ml', 18)">Adicionar</button>
+        </div>
+
+        <div class="item">
+            <img src="vmver.avif">
+            <h3>Açaí 700ml</h3>
+            <p>R$ 23,00</p>
+            <button onclick="addToCart('Açaí 700ml', 23)">Adicionar</button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 Açaí Delícia — Todos os direitos reservados</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

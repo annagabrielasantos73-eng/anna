@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finalizar Compra</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <ul id="cart-items" class="cart-list"></ul>
+<h3>Total: R$ <span id="total">0.00</span></h3>
+
+
+<header class="header">
+    <h1>Finalizar Pedido</h1>
+</header>
+
+<section class="checkout">
+    <h2>Seu Carrinho</h2>
+    <ul id="cart-items"></ul>
+    <h3>Total: R$ <span id="total"></span></h3>
+
+    <h2>Login</h2>
+    <input type="text" id="nome" placeholder="Seu nome">
+    <input type="text" id="endereco" placeholder="Endereço">
+
+    <h2>Pagamento</h2>
+    <select id="pagamento">
+        <option>Pix</option>
+        <option>Cartão</option>
+        <option>Dinheiro</option>
+    </select>
+
+    <h2>Entrega</h2>
+    <select id="entrega">
+        <option>Delivery</option>
+        <option>Retirada</option>
+    </select>
+
+    <button class="btn" onclick="finalizarPedido()">Finalizar Pedido</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
